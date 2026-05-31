@@ -50,9 +50,21 @@ jobs:
           target: ${{ matrix.platform.target }}
           args: "--locked --release"
           strip: true
-      - name: Publish artifacts and release
+      - name: Publish artifacts and release - VPP
         uses: houseabsolute/actions-rust-release@v0.0.7
         with:
-          executable-name: ubi
+          executable-name: vpp
           target: ${{ matrix.platform.target }}
           changes-file: ""
+      - name: Publish artifacts and release - vpp
+        uses: houseabsolute/actions-rust-release@v0.0.7
+        with:
+          executable-name: vpp
+          target: ${{ matrix.platform.target }}
+          changes-file: ""  
+      - name: Publish artifacts and release - vsound
+        uses: houseabsolute/actions-rust-release@v0.0.7
+        with:
+          executable-name: vsound
+          target: ${{ matrix.platform.target }}
+          changes-file: ""  
