@@ -56,12 +56,6 @@ jobs:
           executable-name: vpp
           target: ${{ matrix.platform.target }}
           changes-file: ""
-      - name: Publish artifacts and release - vpp
-        uses: houseabsolute/actions-rust-release@v0.0.7
-        with:
-          executable-name: vpp
-          target: ${{ matrix.platform.target }}
-          changes-file: ""  
       - name: Publish artifacts and release - vsound
         uses: houseabsolute/actions-rust-release@v0.0.7
         with:
